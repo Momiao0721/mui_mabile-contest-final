@@ -1,7 +1,9 @@
-# 中职移动应用与开发 · 参赛练习项目集
+# 中职移动应用与开发 · 成品项目集
 
-> 中职移动应用开发成品（未必但是很快就会完整，每天更新），基于 **DCloud MUI** 框架开发。
-> A vocational mobile app development project — work in progress, updated daily. Built with the DCloud MUI framework.
+> 中职移动应用开发**成品库**（已完成），基于 **DCloud MUI** 框架开发。
+> A vocational mobile app development project — **finished**. Built with the DCloud MUI framework.
+
+> 📎 练习/训练过程见练习库：[Mui-H5-JavaScript-CSS-HTML](https://github.com/Momiao0721/Mui-H5-JavaScript-CSS-HTML)
 
 很菜喵，慢慢来 OVO，有路过的大佬愿意指点指点就太感谢了 ^_^
 
@@ -9,7 +11,7 @@
 
 ## 📖 这是什么
 
-面向 **2026 山西省第二十届职业院校技能大赛（中职组）移动应用与开发赛项**的参赛练习项目集。
+面向 **2026 山西省第二十届职业院校技能大赛（中职组）移动应用与开发赛项**的参赛成品项目集。
 
 全部基于原生 **HTML5 + CSS3 + JavaScript** + **MUI 3.7.3** + **HBuilderX**，
 无构建工具，用 HBuilderX 打开即可运行。
@@ -23,10 +25,11 @@
 ```
 .
 ├── 时代楷模/
-│   └── GongnengLianXi2/                 ⭐ 19 个页面 · 最完整
-├── 数字社区（新）持续更新/                 7 个页面 · 当前主力版本
-├── 智慧党建/                            8 个页面
-└── mui-signup-practice(数字社区持续更新)/    10 个页面 · 旧版（已被新版替代）
+│   └── GongnengLianXi2/          ⭐ 19 页 · 最完整（成品）
+├── 数字社区（新）持续更新/        7 页 · 当前主力（成品）
+├── 智慧党建/                      8 页（成品）
+└── archive/
+    └── 数字社区-旧版/             10 页 · 已被新版替代（仅留档参考）
 ```
 
 ---
@@ -38,7 +41,7 @@
 | **时代楷模** | 楷模新闻 / 英雄 / 公益 / 心得 / 数据 | **19** | ✅ **最完整** |
 | **数字社区（新）** | 社区 / 友邻社交 / 公告 | 7 | ✅ 当前主力 |
 | **智慧党建** | 党员中心 / 党建动态 / 数据 | 8 | ✅ 可运行 |
-| 数字社区（旧） | 社区 / 友邻社交 / 公告 | 10 | ⚠️ 已被新版替代 |
+| 数字社区（旧） | 社区 / 友邻社交 / 公告 | 10 | 🗄️ 已归档（被新版替代） |
 
 ---
 
@@ -68,7 +71,6 @@
 | 页面模板 | `ShengbianYinXingHTL.html` | 模板 |
 
 **亮点**
-
 - ✅ 轮播图首尾复制节点实现**无限循环** + 圆点指示器
 - ✅ **增删改（CRUD）** 三套表单：加感言、加笔记、编笔记
 - ✅ 报名流程：确认框 → POST → **重新请求刷新人数** → 防重复报名
@@ -91,15 +93,14 @@
 | 数据分析 | `exe/sjfx.html` | echarts 三图 |
 
 **亮点**
-
 - ✅ **社区通知滚动播放**：`<marquee>` 拼接所有通知内容
 - ✅ **宫格 8 个真实功能名**：开门 / 我的房屋 / 我的车位 / 物业缴费 / 扫码取件 / 社区公告 / 社区电话 / 投诉建议
 - ✅ 社区动态列表：**图片在右**（`mui-pull-right`）+ 标题 + 评论数 + 时间
 - ✅ 公告页签**真筛选**：`loadNotice({noticeStatus: 0/1}, 容器)`
 - ✅ 分段控件 + 接口条件查询
 
-> 📌 旧版 `mui-signup-practice(数字社区持续更新)` 是同一个主题的早期版本（10 页），
-> README 里已标注「废弃版」，保留仅作对比。
+> 📌 旧版已归档到 `archive/数字社区-旧版/`，是同一个主题的早期版本（10 页），
+> 已被新版替代，仅保留作对比参考。
 
 ---
 
@@ -118,7 +119,6 @@
 | 数据分析 | `exe/sjfx.html` | echarts 三图 |
 
 **亮点**
-
 - ✅ 三段式页面：顶部轮播 + 中间基层动态 + 下半组织活动
 - ✅ 宫格 `mui-col-xs-4` 精确实现「每行 3 个」
 - ✅ 多 Tab（5 个）+ 子页面全套
@@ -142,8 +142,7 @@
 ## 🎯 已练到的知识点
 
 - [x] **登录**：判空校验、`POST /login` + `JSON.stringify`、存 token、跳主框架
-- [x] **底部导航**：`mui.init({subpages})` + `plus.webview.getWebviewById().show()`
-      （MUI 对 `.mui-tab-item` **自动切 `mui-active` 高亮**，无需手写）
+- [x] **底部导航**：`mui.init({subpages})` + `plus.webview.getWebviewById().show()` （MUI 对 `.mui-tab-item` **自动切 `mui-active` 高亮**，无需手写）
 - [x] **轮播图**：首尾复制节点无限循环、圆点指示器、自动播放
 - [x] **宫格布局**：`mui-grid-view mui-grid-9` + `mui-col-xs-4`（每行 3 个）
 - [x] **列表渲染**：循环拼 HTML → 一次性写入 `innerHTML`
@@ -174,25 +173,25 @@ HBuilderX → 文件 → 打开目录 → 选择 数字社区（新）持续更�
 每个项目的 `js/http.js` 需要自己填：
 
 ```javascript
-var http    = 'http://YOUR_SERVER_HOST:PORT';            // 调接口（不带 /prod-api）
-var httpimg = 'http://YOUR_SERVER_HOST:PORT/prod-api';   // 显示图片（带 /prod-api）
+var http = 'http://YOUR_SERVER_HOST:PORT'; // 调接口（不带 /prod-api）
+var httpimg = 'http://YOUR_SERVER_HOST:PORT/prod-api'; // 显示图片（带 /prod-api）
 ```
 
 示例：
 
 ```javascript
 // 浏览器调试
-var http    = 'http://127.0.0.1:9000';
+var http = 'http://127.0.0.1:9000';
 var httpimg = 'http://127.0.0.1:9000/prod-api';
 
 // 模拟器 / 真机（用本机局域网 IP）
-var http    = 'http://192.168.1.100:9000';
+var http = 'http://192.168.1.100:9000';
 var httpimg = 'http://192.168.1.100:9000/prod-api';
 ```
 
 > ⚠️ **两个变量的区别很重要**
 > - `http` —— 只用来**调接口**，末尾**不带** `/prod-api`、也**不带** `/`
-> - `httpimg` —— 只用来**显示图片**，末尾**带** `/prod-api`，且**不要再加 `/`**
+> - `httpimg` —— 只用来**显示图片**，末尾**带** `/prod-api`，且**不要再加** `/`
 >
 > 因为接口返回的图片字段（如 `/profile/p1.jpg`）本身以 `/` 开头，
 > 两边都带斜杠会拼成 `//profile/p1.jpg`，图片就加载不出来。
@@ -206,13 +205,20 @@ HBuilderX →「运行」→「运行到手机或模拟器」
 ### 4. 接口返回格式
 
 ```json
-{ "code": 200, "msg": "操作成功", "rows": [ ... ], "total": 10 }
+{
+  "code": 200,
+  "msg": "操作成功",
+  "rows": [ ... ],
+  "total": 10
+}
 ```
 
 `code == 200` 表示成功。需要认证的接口带：
 
 ```javascript
-headers: { 'Authorization': localStorage.getItem('token') }
+headers: {
+  'Authorization': localStorage.getItem('token')
+}
 ```
 
 ---
@@ -227,21 +233,11 @@ headers: { 'Authorization': localStorage.getItem('token') }
 
 ---
 
-## 📝 后续计划
-
-- [ ] 补完数字社区的 `sqfw.html`（社区服务）页面
-- [ ] 时代楷模的宫格入口补齐对应页面
-- [ ] 各项目打包 release 版 APK
-- [ ] 继续按赛题迭代（每天更新）
-
----
-
 ## ⚠️ 说明
 
-- 本仓库为**个人学习练习记录**，代码以「能跑通、看得懂」为主，**非生产级代码**。
+- 本仓库为**参赛成品/个人学习记录**，代码以「能跑通、看得懂」为主，**非生产级代码**。
 - 部分项目是同一功能的**多个迭代版本**，保留历史版本用于对比学习。
-- **图片素材版权归原作者所有**，仅作学习用途，**不做任何商业用途**。
-  如涉及侵权请联系删除。
+- **图片素材版权归原作者所有**，仅作学习用途，**不做任何商业用途**。 如涉及侵权请联系删除。
 - 仓库内**不含**任何赛项原始资料、官方文档或选手个人信息。
 - **MUI 框架**版权归 [DCloud](https://www.dcloud.io/) 所有，采用 MIT 开源协议，已保留原版权声明。
 - **ECharts** 版权归 Apache 基金会所有。
@@ -251,15 +247,13 @@ headers: { 'Authorization': localStorage.getItem('token') }
 ## 📄 License
 
 **代码部分**：学习用途，可自由参考。
-
 **框架与第三方库**：遵循各自开源协议（MUI - MIT，ECharts - Apache 2.0）。
-
 **图片素材**：**不适用**，版权归原作者，请勿二次分发。
 
 ---
 
 <div align="center">
 
-每天更新中，欢迎 ⭐ star 关注进度～
+成品库 · 练习过程见 [Mui-H5-JavaScript-CSS-HTML](https://github.com/Momiao0721/Mui-H5-JavaScript-CSS-HTML) · 欢迎 ⭐ star～
 
 </div>
